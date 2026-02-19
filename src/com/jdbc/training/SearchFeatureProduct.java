@@ -18,7 +18,6 @@ public class SearchFeatureProduct {
         String password = "tiger";
 
         Scanner sc = new Scanner(System.in);
-
         System.out.println("Enter Order Type (or press Enter to skip): ");
         String orderType = sc.nextLine();
 

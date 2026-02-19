@@ -124,7 +124,6 @@ public class BatchwiseExecute {
 	            System.out.println("\nTransaction committed successfully!");
 
 	        } catch (Exception e) {
-
 	            try {
 	                if (con != null) {
 	                    con.rollback();

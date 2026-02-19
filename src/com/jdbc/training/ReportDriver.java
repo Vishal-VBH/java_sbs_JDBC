@@ -7,7 +7,6 @@ import java.util.List;
 public class ReportDriver {
 
     public static void main(String[] args) {
-    	
 
         String url = "jdbc:postgresql://localhost:5433/sbs_db";
         String username = "postgres";

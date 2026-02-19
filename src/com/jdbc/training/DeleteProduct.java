@@ -37,7 +37,6 @@ public class DeleteProduct {
             String checkQuery = "SELECT COUNT(*) FROM orders WHERE product_id = ?";
             checkStmt = conn.prepareStatement(checkQuery);
             checkStmt.setInt(1, productId);
-
             rs = checkStmt.executeQuery();
 
             if (rs.next()) {
