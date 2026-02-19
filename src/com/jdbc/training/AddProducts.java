@@ -9,7 +9,7 @@ import java.sql.SQLException;
 import java.util.Scanner;
 
 public class AddProducts {
-
+	//we are checking
 
     public static void main(String[] args) {
 
@@ -22,6 +22,7 @@ public class AddProducts {
         PreparedStatement insertStmt = null;
         ResultSet rs = null;
         Scanner sc = null;
+        int j = 0;
 
         try {
             //Load Driver

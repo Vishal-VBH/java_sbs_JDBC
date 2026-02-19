@@ -19,6 +19,8 @@ public class BatchwiseExecute {
 	 * 
 	 * Requirements: --> use addBatch() and executeBatch() methods
 	 * con.setAutoCommit(false); con.commit(); con.rollback();
+	 * 
+	 * 
 	 */
 	  public static void main(String[] args) {
 

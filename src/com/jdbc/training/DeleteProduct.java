@@ -33,7 +33,7 @@ public class DeleteProduct {
             System.out.print("Enter Product ID to delete: ");
             int productId = sc.nextInt();
 
-            // Check orders
+            // Check orderss
             String checkQuery = "SELECT COUNT(*) FROM orders WHERE product_id = ?";
             checkStmt = conn.prepareStatement(checkQuery);
             checkStmt.setInt(1, productId);

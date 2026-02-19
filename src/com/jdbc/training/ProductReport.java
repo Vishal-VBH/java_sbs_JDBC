@@ -31,6 +31,7 @@ public class ProductReport {
 		this.totalRevenue = totalRevenue;
 	}
 	
+	
 	 @Override
 	    public String toString() {
 	        return "ProductReport{" +

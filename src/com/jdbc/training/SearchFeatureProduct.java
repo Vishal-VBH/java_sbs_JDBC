@@ -10,6 +10,7 @@ import java.util.Scanner;
 
 public class SearchFeatureProduct {
 
+	
     public static void main(String[] args) {
 
         String url = "jdbc:postgresql://localhost:5433/sbs_db";
